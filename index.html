@@ -3,145 +3,62 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tavin Makai · Drawings and Paintings, Montreal</title>
-<meta name="description" content="Drawings and paintings by Tavin Makai, Mile End Montreal. Everything is for sale. Message me.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=6">
+<title>Tavin Makai</title>
+<meta name="description" content="I'm Tavin Makai, an artist based in Montreal. Selected paintings and drawings.">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 
-<!-- slim bar that slides in on scroll -->
-<div class="slimbar" id="slimbar">
-  <a class="slimbar-name" href="#top">tavin makai</a>
-  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
-    <span></span><span></span><span></span>
-  </button>
-  <nav class="slimbar-nav" id="slimbarNav">
+<header class="header">
+  <h1 class="name"><a href="#top">Tavin Makai</a></h1>
+  <nav>
     <a href="#work">Work</a>
-    <a href="#forsale">For Sale</a>
-    <a href="#commissions">Commissions</a>
-    <a href="#business">For Businesses</a>
     <a href="#about">About</a>
-  </nav>
-</div>
-
-<!-- big hero -->
-<header class="top-hero" id="top">
-  <div class="hero-row">
-    <h1>tavin makai</h1>
-    <div class="hero-dude">
-      <img class="hero-doodle" src="images/doodle-peace-dude.jpg" alt="Peace dude doodle" width="400" height="400">
-      <span class="hero-dude-cap">that's me, basically</span>
-    </div>
-  </div>
-  <p class="hero-sub">drawings and paintings from mile end, montreal</p>
-  <nav class="hero-nav">
-    <a href="#work">Work</a>
-    <a href="#forsale">For Sale</a>
-    <a href="#commissions">Commissions</a>
-    <a href="#business">For Businesses</a>
-    <a href="#about">About</a>
+    <a href="https://www.instagram.com/tavinmakai" target="_blank" rel="noopener">Instagram</a>
   </nav>
 </header>
 
-<main>
+<main id="top">
 
-  <section class="section" id="work">
-    <div class="forsale-anchor" id="forsale">
-      <h3 class="label">Paintings</h3>
-      <p class="lede">Like something? <a href="https://ig.me/m/tavinmakai" target="_blank" rel="noopener">Message me</a> and we'll meet in Mile End.</p>
-      <div class="grid grid-paintings">
-        <aside class="pet-sign">
-          <h4>Want something custom?</h4>
-          <p>I'll work with you to make something you're happy with.</p>
-          <a href="https://ig.me/m/tavinmakai" target="_blank" rel="noopener">Let's talk</a>
-        </aside>
-        <figure class="piece" data-full="images/painting-red-cat.jpg" data-caption="Cat on Red, acrylic on canvas, $300">
-          <img src="images/painting-red-cat.jpg" alt="Acrylic painting of a tabby cat on a red background" loading="lazy">
-          <figcaption><span class="t">Cat on Red</span><span class="m">acrylic on canvas · $300</span><a class="want" href="https://ig.me/m/tavinmakai" target="_blank" rel="noopener">I want this</a></figcaption>
-        </figure>
-        <figure class="piece" data-full="images/painting-lighter.jpg" data-caption="Ball up, oil on canvas, $500">
-          <img src="images/painting-lighter.jpg" alt="Oil painting of a person lighting a hand-rolled cigarette" loading="lazy">
-          <figcaption><span class="t">Ball up</span><span class="m">oil on canvas · $500</span><a class="want" href="https://ig.me/m/tavinmakai" target="_blank" rel="noopener">I want this</a></figcaption>
-        </figure>
-        <figure class="piece" data-full="images/painting-snow-figure.jpg" data-caption="Roach, acrylic on wood, $350">
-          <img src="images/painting-snow-figure.jpg" alt="Acrylic painting of a hooded figure in the snow, painted on wood" loading="lazy">
-          <figcaption><span class="t">Roach</span><span class="m">acrylic on wood · $350</span><a class="want" href="https://ig.me/m/tavinmakai" target="_blank" rel="noopener">I want this</a></figcaption>
-        </figure>
-      </div>
-    </div>
+  <section id="work" class="work">
+    <h2>Paintings</h2>
 
-    <h3 class="label">Doodles</h3>
-    <div class="grid">
-      <figure class="piece bare" data-full="images/doodle-catnip-cat.jpg" data-caption="Ink on paper">
-        <img src="images/doodle-catnip-cat.jpg" alt="Ink doodle of a panicking cat saying I'm all out of catnip" loading="lazy">
-      </figure>
-      <figure class="piece bare" data-full="images/doodle-uhh-cat.jpg" data-caption="Ink on paper">
-        <img src="images/doodle-uhh-cat.jpg" alt="Ink doodle of an awkward cat saying uhh" loading="lazy">
-      </figure>
-      <figure class="piece bare" data-full="images/doodle-peace-dude.jpg" data-caption="Ink on paper">
-        <img src="images/doodle-peace-dude.jpg" alt="Ink doodle of a cartoon dog giving a peace sign" loading="lazy">
-      </figure>
-    </div>
-    <p class="note">New stuff daily on <a href="https://www.instagram.com/tavinmakai" target="_blank" rel="noopener">Instagram</a>.</p>
-  </section>
+    <figure class="piece piece--large" data-full="images/painting-lighter.jpg" data-caption="Ball up, 2026, oil on canvas">
+      <img src="images/painting-lighter.jpg" alt="Oil painting of a person lighting a hand-rolled cigarette">
+      <figcaption><em>Ball up</em><span>2026 · Oil on canvas</span></figcaption>
+    </figure>
 
-  <section class="section" id="commissions">
-    <h2>Commissions</h2>
-    <p class="lede">Want something drawn?</p>
-    <div class="rows">
-      <div class="row">
-        <div><h3>Custom doodles</h3><p>Characters, caricatures, whatever.</p></div>
-        <span class="price">from $40</span>
-      </div>
-      <div class="row">
-        <div><h3>Something else?</h3><p>Shoot me a message and we can figure something out.</p></div>
-        <a class="price link" href="https://ig.me/m/tavinmakai" target="_blank" rel="noopener">Just ask</a>
-      </div>
-    </div>
-    <p class="note"><a href="https://ig.me/m/tavinmakai" target="_blank" rel="noopener">Let's do it</a></p>
-  </section>
+    <figure class="piece piece--large" data-full="images/painting-snow-figure.jpg" data-caption="Roach, 2025, acrylic on wood">
+      <img src="images/painting-snow-figure.jpg" alt="Acrylic painting of a hooded figure in the snow, painted on wood" loading="lazy">
+      <figcaption><em>Roach</em><span>2025 · Acrylic on wood</span></figcaption>
+    </figure>
 
-  <section class="section" id="business">
-    <h2>For Businesses</h2>
-    <p class="lede">Need a design for your business?</p>
-    <div class="shop">
-      <figure class="piece" data-full="images/promo-drunk-chicken.jpg?v=2" data-caption="Shop sign, ink on paper">
-        <img src="images/promo-drunk-chicken.jpg?v=2" alt="Hand-drawn promo sign of a drunk chicken" loading="lazy">
-        <figcaption><span class="t">Shop sign</span><span class="m">ink on paper</span></figcaption>
+    <h2 class="drawings-heading">Drawings</h2>
+
+    <div class="pair">
+      <figure class="piece" data-full="images/doodle-catnip-cat.jpg" data-caption="Untitled, ink on paper">
+        <img src="images/doodle-catnip-cat.jpg" alt="Ink drawing of a panicking cat" loading="lazy">
+        <figcaption><em>Untitled</em><span>Ink on paper</span></figcaption>
       </figure>
-      <div class="shop-text">
-        <p>Hand-drawn signs, merch, and promo art for local businesses. Tell me what you need.</p>
-        <p><a href="https://ig.me/m/tavinmakai" target="_blank" rel="noopener">Let's talk</a></p>
-      </div>
-    </div>
-    <h3 class="label">Examples</h3>
-    <div class="grid">
-      <figure class="piece" data-full="images/promo-ubisoft-sign.jpg" data-caption="Promo sign, ink on paper">
-        <img src="images/promo-ubisoft-sign.jpg" alt="Hand-drawn Ubisoft discount sign hanging at the sandwich shop" loading="lazy">
-        <figcaption><span class="t">Ubisoft promo</span><span class="m">ink on paper</span></figcaption>
-      </figure>
-      <figure class="piece" data-full="images/promo-cotoletta-sign.jpg" data-caption="Menu signs, ink on paper">
-        <img src="images/promo-cotoletta-sign.jpg" alt="Hand-drawn menu signs in the shop display case" loading="lazy">
-        <figcaption><span class="t">Menu signs</span><span class="m">ink on paper</span></figcaption>
+
+      <figure class="piece" data-full="images/doodle-peace-dude.jpg" data-caption="Untitled, ink on paper">
+        <img src="images/doodle-peace-dude.jpg" alt="Ink drawing of a cartoon dog giving a peace sign" loading="lazy">
+        <figcaption><em>Untitled</em><span>Ink on paper</span></figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="section" id="about">
+  <section id="about" class="about">
     <h2>About</h2>
-    <p>I'm Tavin. I draw and paint in Mile End, Montreal.</p>
-    <p class="dim">Sketchbooks, doodles, oil paint.</p>
-    <p class="note"><a href="https://www.instagram.com/tavinmakai" target="_blank" rel="noopener">Instagram @tavinmakai</a> · <a href="https://ig.me/m/tavinmakai" target="_blank" rel="noopener">Message me</a></p>
+    <p>I'm an artist based in Montreal. My work moves between painting and drawing, centred on figures, animals, and characters.</p>
+    <p><a href="https://www.instagram.com/tavinmakai" target="_blank" rel="noopener">Instagram @tavinmakai</a></p>
   </section>
 
 </main>
 
-<footer class="footer">
-  <p>© 2026 Tavin Makai · Mile End, Montreal</p>
-  <p class="dim">Pickup in Mile End. Message me.</p>
+<footer>
+  <span>© Tavin Makai</span>
+  <span>Montreal</span>
 </footer>
 
 <div class="lightbox" id="lightbox" aria-hidden="true">
@@ -150,6 +67,6 @@
   <button class="lightbox-close" id="lightboxClose" aria-label="Close">×</button>
 </div>
 
-<script src="script.js"></script>
+<script src="script.js?v=7"></script>
 </body>
 </html>
